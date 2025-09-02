@@ -1,0 +1,45 @@
+.main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
+  gap: 20px;
+
+}
+.ab{
+  display: flex;
+  flex-wrap: wrap;
+  /* flex-direction: column; */
+  gap: 20px;
+  width: 18%;
+  /* flex-direction: column; */
+    justify-content: center;
+  align-items: center;
+  background-color: rgba(229, 231, 235, 0.788);
+}
+.a{
+  justify-content: center;
+  align-items: center;
+  background-color: blanchedalmond;
+}
+.b{
+  
+  align-items: center;
+  justify-content: center;
+  background-color: burlywood;
+  color: white;
+}
+.b button{
+  background-color: goldenrod;
+  color: white;
+}
+.c{
+    align-items: center;
+  justify-content: center;
+  background-color: darksalmon;
+   color: white;
+}
+.c button{
+  background-color: rgb(112, 83, 10);
+  color: white;
+}
